@@ -1,0 +1,12 @@
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: servicio-streamlit-datapath-rafael-berrios-m2s7
+spec:
+  template:
+    spec:
+      containers:
+        - image: us-central1-docker.pkg.dev/project-mlops12-rafael-berrios/repo-mlops12-m2s7/image-v6-breastcancer-streamlit-datapath:latest
+          env:
+          ports:
+            - containerPort: 8080
